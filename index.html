@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rotenda Media & Events</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Roboto&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <nav class="navbar">
+        <div class="logo">Rotenda Media & Events</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle">&#9776;</div>
+    </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+    <img src="images/hero.jpg" alt="Rotenda Media & Events Hero Image" class="hero-image">
+    <div class="hero-content">
+        <h1>Your Vision. Our Stage.</h1>
+        <p>Complete Excellence in Events & Media</p>
+        <button id="openModal" class="cta-button">Book a Consultation</button>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about" class="fade-in">
+    <h2>About Us</h2>
+    <p>Rotenda Media & Events is a premium, full-service event management and media company dedicated to creating unforgettable experiences for corporate and private clients. From concept development to execution, media coverage, equipment hire, staffing, event branding, corporate stationery, and media training, we provide everything clients need under one trusted brand.</p>
+    <h3>About the Director</h3>
+    <p>Mrs. Rotenda Ramudzuli, founder and director, is a highly experienced media professional with over 15 years in radio and television. She combines creativity, leadership, and technical expertise to deliver events that are professionally executed and deeply engaging. Rotenda specializes in media management, digital marketing, event coordination, and media training, ensuring every project is of premium quality.</p>
+</section>
+
+<!-- Services -->
+<section id="services" class="fade-in">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+        <div class="service-card">
+            <img src="images/service1.jpg" alt="Event Organization">
+            <h3>Event Organization</h3>
+            <p>Full planning, venue sourcing, timelines, coordination, and on-site management.</p>
+        </div>
+        <div class="service-card">
+            <img src="images/service2.jpg" alt="Equipment Hire">
+            <h3>Equipment Hire</h3>
+            <p>Audio, visual, furniture, décor, and DJ/AV equipment for all event types.</p>
+        </div>
+        <div class="service-card">
+            <img src="images/service3.jpg" alt="Staffing">
+            <h3>Staffing</h3>
+            <p>MCs, coordinators, security, waitstaff, bartenders, and technicians.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Portfolio -->
+<section id="portfolio" class="fade-in">
+    <h2>Portfolio</h2>
+    <p>Explore our past events and media projects.</p>
+    <!-- Filters -->
+    <div class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="corporate">Corporate</button>
+        <button class="filter-btn" data-filter="private">Private</button>
+        <button class="filter-btn" data-filter="media">Media</button>
+        <button class="filter-btn" data-filter="wedding">Weddings</button>
+    </div>
+
+    <div class="gallery-grid">
+        <div class="gallery-item" data-category="corporate">
+            <img src="images/portfolio1.jpg" alt="Corporate Launch Event" class="portfolio-img" data-caption="Corporate Launch Event – Johannesburg, 2024">
+        </div>
+        <div class="gallery-item" data-category="wedding">
+            <img src="images/portfolio2.jpg" alt="Luxury Wedding" class="portfolio-img" data-caption="Luxury Wedding – Pretoria, 2023">
+        </div>
+        <div class="gallery-item" data-category="media">
+            <img src="images/portfolio3.jpg" alt="Media Training Workshop" class="portfolio-img" data-caption="Media Training Workshop – Sandton, 2025">
+        </div>
+        <div class="gallery-item" data-category="private">
+            <img src="images/portfolio4.jpg" alt="Private Gala Dinner" class="portfolio-img" data-caption="Private Gala Dinner – Cape Town, 2024">
+        </div>
+    </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+    <div id="lightbox-caption" class="lightbox-caption"></div>
+    <div class="lightbox-nav">
+        <span id="prev">&#10094;</span>
+        <span id="next">&#10095;</span>
+    </div>
+</div>
+
+<!-- Contact -->
+<section id="contact" class="fade-in">
+    <h2>Contact Us</h2>
+    <p>Get in touch with us for your next event.</p>
+    <button id="openModal2" class="cta-button">Contact Us</button>
+</section>
+
+<!-- Contact Modal -->
+<div id="contactModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Send Us a Message</h2>
+        <form id="modalContactForm" action="https://formspree.io/f/your-form-id" method="POST">
+            <label for="nameModal">Name</label>
+            <input type="text" id="nameModal" name="name" required>
+            <label for="emailModal">Email</label>
+            <input type="email" id="emailModal" name="_replyto" required>
+            <label for="phoneModal">Phone</label>
+            <input type="tel" id="phoneModal" name="phone">
+            <label for="messageModal">Message</label>
+            <textarea id="messageModal" name="message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <p id="modalFormMessage"></p>
+    </div>
+</div>
+
+<!-- Floating Contact -->
+<button id="floatingContact" class="floating-btn">Contact Us</button>
+<button id="topBtn">&#8679;</button>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2025 Rotenda Media & Events | <a href="mailto:info@rotendamedia.co.za">info@rotendamedia.co.za</a> | 072 961 7000</p>
+    <div class="social-icons">
+        <a href="#" target="_blank">Instagram</a> |
+        <a href="#" target="_blank">Facebook</a> |
+        <a href="#" target="_blank">LinkedIn</a>
+    </div>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>
